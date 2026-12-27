@@ -1,0 +1,24 @@
+# Never put private installation material here
+.env
+.env.*
+secrets.yaml
+*.private.*
+private/
+exports/
+backups/
+recordings/
+runs/
+.giga/
+.venv/
+__pycache__/
+.DS_Store
+*.weights
+*.safetensors
+*.onnx
+*.wav
+*.mp3
+*.mp4
+*.png
+*.zip
+*.tar
+*.tar.gz
