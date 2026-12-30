@@ -58,7 +58,7 @@
 - [ ] Изучить модель и официальный SDK по REFERENCES, понять причину выбора по docs/10-design-decisions.md; выбрать поддерживаемый runtime.
 - [ ] Самостоятельно реализовать разрешённые intents и handlers. Не требуется точный legacy формат A–Q, если новая модель/runtime использует другой надёжный контракт.
 - [ ] Параметризовать все rooms/entities/calendars/users/device registrations, проверить allowlist действий и bounds.
-- [ ] Реализовать/перенести browser Vosk wake + VAD + prefix gate + follow-up + lifecycle по документации.
+- [ ] Подключить один TinyASR для двух этапов. Проверить отдельное имя, сигнал готовности, команду, отмену и возврат из фона по [сценарию панели](docs/05-vanya-voice.md).
 - [ ] Установить assets из официальных источников, проверить лицензии/хеши. Не копировать скрытые личные каталоги.
 - [ ] Прогнать negatives, ambiguous commands, cancellation, permissions, unavailable devices; запретить произвольные service calls от модели.
 - [ ] Измерить реальную цепочку речи на Pi/iPad, скрытие страницы, resume и false wakes.
