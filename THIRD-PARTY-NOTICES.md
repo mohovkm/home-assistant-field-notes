@@ -13,3 +13,5 @@
 - Kiosk Mode, Mushroom, HA и другие repositories имеют собственные лицензии.
 
 Лицензию собственной реализации нужно выбрать отдельно. Перед публикацией своей реализации выбрать лицензию и проверить заимствования.
+
+Иконки на [снимках киоска](docs/04-ipad-dashboard.md#галерея) взяты из [Material Design Icons от Pictogrammers](https://pictogrammers.com/library/mdi/) через пакет `@mdi/js` 7.4.47. См. [лицензию коллекции](https://pictogrammers.com/docs/general/license/).
